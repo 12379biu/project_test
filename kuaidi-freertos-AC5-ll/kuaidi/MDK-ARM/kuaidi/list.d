@@ -1,0 +1,12 @@
+kuaidi\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/list.c
+kuaidi\list.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+kuaidi\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+kuaidi\list.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+kuaidi\list.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+kuaidi\list.o: ../Core/Inc/FreeRTOSConfig.h
+kuaidi\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+kuaidi\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+kuaidi\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+kuaidi\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+kuaidi\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+kuaidi\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

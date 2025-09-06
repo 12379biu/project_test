@@ -1,0 +1,16 @@
+kuaidi\my_task.o: ..\src\my_task.cpp
+kuaidi\my_task.o: ..\inc\my_task.h
+kuaidi\my_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+kuaidi\my_task.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+kuaidi\my_task.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+kuaidi\my_task.o: ../Core/Inc/FreeRTOSConfig.h
+kuaidi\my_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+kuaidi\my_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+kuaidi\my_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+kuaidi\my_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+kuaidi\my_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+kuaidi\my_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+kuaidi\my_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+kuaidi\my_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+kuaidi\my_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h
+kuaidi\my_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h
